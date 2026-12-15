@@ -1,0 +1,108 @@
+Artcoin Tokenomics — Whitepaper Revision Draft
+> [!WARNING]
+> **Draft for internal review only. Not part of the published whitepaper.** This document proposes operating policy to support the ART Protocol Whitepaper. Figures and examples marked "proposed" or "example" are not implemented on-chain and are not contractually binding. Final wording and figures depend on the on-chain audit, existing contractual obligations, U.S. legal review, and Foundation approval.
+Version 1.1 · December 2026 · Based on the Korean source draft (v1.0), aligned with Whitepaper v2.0
+---
+How this draft relates to the Whitepaper
+The Korean source draft was written against an earlier whitepaper. Where it conflicted with the current Whitepaper v2.0, v2.0 has been kept and the draft has been changed to match. This draft adds operating detail (utility by service, mainnet validator principles, treasury controls, reporting, roadmap, risks). It does not change any commitment in v2.0.
+Resolution log
+Topic	Source draft proposed	Resolution in this draft
+Total supply	Keep 10,000,000,000 ART; no burn	v2.0 kept: 10,000,000,000 ART now, 1,000,000,000 ART after the planned burn of 9,000,000,000 ART
+Allocation	Original seven allocations, as shares of 10B	v2.0 kept: allocations are shares of the internal reserves after the burn, under v2.0 names
+Token sales	Community Access Sale and Private Sales	Not adopted. No allocation is sold or offered to investors (v2.0 §3)
+PancakeSwap liquidity	$50,000 ART/USDT liquidity	Not adopted. ART Protocol does not arrange, pay for, or support liquidity (v2.0 §2.3, §3)
+Staking on Base	Base-stage staking with rewards from the Validator Pool	Not adopted. Validator and staking programs are not offered (v2.0 §5)
+Validator rewards	1B ART pool, annual cap example (50M ART, −20% a year)	Kept only as design principles for the planned mainnet; no pool or reward figures, since no reserve is assigned to validator rewards in v2.0
+Payment role	ART not the default payment method for service fees	v2.0 kept: ART pays platform service fees. Artwork and RWA trade amounts and third-party costs are paid separately, as the source draft proposed
+Holding-based tiers	Access tiers by holding or locking 10,000–500,000 ART	Not adopted. Features are unlocked by using ART for platform services (v2.0 §2.2), not by holding it (v2.0 §2.3)
+Product names	"TelleZon"	"TeleZon", as in v2.0
+---
+1. Purpose and principles
+This draft sets out operating policy for Artcoin (ART) within the commitments of Whitepaper v2.0:
+Keep the existing Base contract. No new contract, token swap, or new issuance.
+Execute the planned burn as described in v2.0, then publish the circulating supply.
+Use ART only for services ART Protocol itself operates (v2.0 §2.2).
+Keep ART separate from asset tokens and from the payment of artwork and RWA trade amounts.
+Do not sell allocations, support liquidity or prices, or offer staking or holding rewards.
+2. Token overview
+Item	Detail
+Name / Symbol	Artcoin / ART
+Type	Internal utility token (ERC-20)
+Network / Contract	Base; existing contract as listed in v2.0 §2.1. Address and admin permissions to be re-verified on-chain (section 8, phase 1)
+Total supply	10,000,000,000 ART (current) → 1,000,000,000 ART after the planned burn
+Issuer	Artcoin Foundation
+Operator	Art Protocol Inc.
+Role	Pays platform service fees, gives fee discounts, unlocks platform features, pays AI agent tasks, rewards community activity (v2.0 §2.2)
+Not used for	Paying the price of artwork, RWA, or asset tokens; third-party costs such as appraisal, custody, and legal fees
+Artcoin and asset tokens
+ART Basket, individual artwork tokens, and other RWA tokens are separate tokens, each with its own assets, rights, and trading terms. Holding Artcoin does not give ownership, copyright, profit rights, or any right in a specific RWA (v2.0 §2.3, §7).
+3. Allocation and execution
+Allocation follows v2.0 §3: after the burn, the 1,000,000,000 ART consists of the circulating supply and the internal reserves. The reserves are allocated Ecosystem Growth 20%, RWA Merchandising 20%, Protocol Development 20%, Network Operations 10%, Community 10%, Strategic Partners 10%, and Foundation 10%, for internal platform use only.
+Execution principles
+Keep the total supply and address of the existing contract.
+Do not issue new tokens to match allocation percentages.
+Move ART between wallets only for an approved purpose in v2.0 §2.2, with records.
+Keep each allocation in a dedicated wallet or accounting sub-account.
+Reconcile actual wallet balances with the allocation before publishing amounts.
+Review any existing agreements that involve ART before the burn. No terms are applied retroactively without legal review.
+4. Utility by service
+ART is used inside each service for the uses in v2.0 §2.2. Asset trades and third-party costs are paid separately.
+Service	ART use	Paid separately
+Art&Asset Market	Market and listing fees, fee discounts, advanced trading and analytics features	Trade amounts settle in the assets the market supports
+ART Basket	Fees for basket data and advanced management features	Basket trades in the relevant asset token and pair
+Artwork Tokenization	Platform fees for tokenization applications, issuance tools, and reporting	Appraisal, custody, legal, and issuance costs under contract
+ENVISAGER	Fees for advanced archiving features, statistics, and professional tools	Product and service costs under separate terms
+ART INDEX (ART100)	Advanced data, charts, and API access fees	—
+AI agents (TeleZon, AI Village)	Payment for agent tasks and advanced agent features	—
+Vault	Fees for advanced monitoring, reports, and management tools	Deposit, redemption, and trading terms per product
+Feature pricing in ART will be announced per service. Access lasts for what was paid for; holding ART alone does not grant access, and service terms may change under the governance process (section 7).
+5. Planned mainnet validators — design principles
+Validator and staking programs are not offered (v2.0 §5). The following principles are proposed as input to the mainnet validator design, which will be published before launch.
+Item	Proposed principle
+Rewards	No fixed hourly reward and no fixed APR; rewards within an approved annual cap
+Reward source	To be set in the mainnet design (for example, platform transaction fees). Any use of internal reserves requires a whitepaper update first
+Operator split	Set after operating-cost analysis
+Performance	Uptime, validation accuracy, security compliance, outages, and misconduct
+Penalties	Rules for double signing, malicious validation, and serious operating violations
+Disclosure	Consensus rules, slashing, delegation, reward formula, and governance published before launch
+
+Stage	Scope
+Base (current)	ERC-20 token only. No staking, locking rewards, or validator programs
+Mainnet preparation	Node registration and testnet validation; any test incentives kept separate from economic rewards and subject to legal review
+Mainnet operation	PoS validators under the published design
+6. Treasury, governance, and reporting
+Area	Required controls and disclosures
+Wallet management	Wallets separated by allocation, published addresses, multisig approval, record of permission changes
+Token movement	Purpose (v2.0 §2.2), amount, receiving wallet, approver, and transaction hash
+Burn	Planned burn transaction; service-usage burns with amounts shown separately for ART paid by users and from reserves (v2.0 §4)
+Circulation	Total supply, circulating supply, and reserve balances by allocation
+Disclosure	Monthly or quarterly Tokenomics Report through the official channels (v2.0 §9)
+7. Governance principles
+Material changes to allocation, burn policy, service pricing in ART, or the mainnet validator design will be announced in advance with the reason and impact, and approved by the Foundation or a designated approval body. Any change that would affect holders or existing obligations requires legal review, and a whitepaper update before it takes effect.
+8. Implementation roadmap
+Phase	Estimated timing	Main work	Output
+1. On-chain verification	Weeks 1–2	Confirm contract, total supply, mint/burn permissions, and holding wallets	Contract & Wallet Audit Report
+2. Allocation register	Weeks 2–3	Reconcile wallets with v2.0 allocations; review existing agreements	Token Allocation Register
+3. Planned burn	After phases 1–2 and legal review	Execute the 9,000,000,000 ART burn; publish the transaction and circulating supply	Burn & Circulation Disclosure
+4. Utility integration	Weeks 4–8	ART payment and fee-discount flows; feature unlocks per service	ART Utility Module
+5. Service rollout	Weeks 8–12	Market, ART Basket, ENVISAGER, ART INDEX, AI agents, Vault	Integrated Utility Services
+6. Mainnet validator design	Before mainnet launch	Apply the principles in section 5	Mainnet Validator Specification
+7. Regular disclosure	After week 12	Circulation, burns, and service usage	Monthly / Quarterly Report
+9. Risk factors
+Risk	Description
+Market	ART may trade on third-party exchanges ART Protocol does not operate; prices and volume may change
+Smart contract	Contract vulnerabilities, permission misuse, and wallet risks; independent audit needed (v2.0 §8)
+Utility	Services and features may change, be suspended, or be restricted by region
+Regulatory	Regulation may apply depending on the token's function and jurisdiction, including the United States, California, and Korea
+RWA	Rights, custody, appraisal, and issuer contracts of underlying assets must be checked separately
+Mainnet	The mainnet and its validator design may change or not launch
+Artcoin does not guarantee price increases, returns, return of principal, rewards, liquidity, or ownership of any asset.
+10. Items to confirm before finalizing
+Exact address, chain, total supply, and admin permissions of the existing ART contract
+Actual holding wallets and balances, and any existing agreements involving ART
+Timing and execution of the planned burn, and the resulting circulating supply
+ART pricing for each service feature
+Reward source and cap for mainnet validators
+Legal review in major jurisdictions, including the United States and Korea
+---
+This document is a policy design draft supporting the whitepaper. Final wording and figures must be adjusted based on the on-chain audit, contractual obligations, legal review, and Foundation approval.
